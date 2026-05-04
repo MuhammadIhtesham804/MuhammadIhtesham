@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  background-color: #EBE3D5;
+  /* Sand Background */
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #EBE3D5;
+  color: #1A1A1A;
+  /* Charcoal Text */
+  overflow-x: hidden;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.page-transition {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
